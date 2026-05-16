@@ -1,0 +1,324 @@
+@media screen and (min-width: 768px) {
+  /* ----------Helpers---------- */
+  .container {
+    width: 768px;
+  }
+
+  .team .container {
+    width: 584px;
+  }
+
+  .footer .container {
+    width: 528px;
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Header---------- */
+
+  .header-nav {
+    gap: 120px;
+  }
+  .header-list {
+    display: flex;
+  }
+
+  .header-address-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .menu-open-btn {
+    display: none;
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Hero---------- */
+  .hero {
+    padding: 112px 0;
+    background-image:
+      linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+      url("../images/hero-bg-tab.jpg");
+  }
+
+  @media screen and (-webkit-min-device-pixel-ratio: 2),
+    (min-resolution: 192dpi),
+    (min-resolution: 2dppx) {
+    .hero-container {
+      background-image:
+        linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+        url("../images/hero-bg-tab-2x.jpg");
+    }
+  }
+
+  .hero-title {
+    font-size: 56px;
+    line-height: 1.07;
+    max-width: 496px;
+    margin-bottom: 36px;
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Advantages---------- */
+
+  .advantages-list {
+    flex-direction: unset;
+    flex-wrap: wrap;
+    gap: 72px 24px;
+  }
+
+  .advantages-item {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+
+  .advantages-subtitle {
+    text-align: unset;
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Team---------- */
+
+  .team-list {
+    gap: 64px 24px;
+  }
+
+  .team-item {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Portfolio---------- */
+
+  .portfolio {
+    padding: 96px 0;
+  }
+
+  .portfolio-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 64px 24px;
+  }
+
+  .portfolio-item {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Footer---------- */
+
+  .footer-container {
+    flex-direction: unset;
+    flex-wrap: wrap;
+    align-items: baseline;
+  }
+
+  .footer-info {
+    text-align: unset;
+    margin-right: 24px;
+    margin-bottom: 72px;
+  }
+
+  .footer-text {
+    text-align: left;
+    max-width: 264px;
+  }
+
+  .footer-social {
+    text-align: unset;
+    margin-bottom: 0;
+  }
+
+  .footer-sub {
+    text-align: unset;
+  }
+
+  .footer-form {
+    flex-direction: row;
+  }
+  /* ---------------------------------------- */
+
+  /* ----------Modal---------- */
+  .modal {
+    width: 408px;
+    min-height: 584px;
+    padding: 72px 24px 24px 24px;
+  }
+
+  /* ---------------------------------------- */
+}
+
+@media screen and (min-width: 1158px) {
+  /* ----------Base---------- */
+  /* ---------------------------------------- */
+  /* ----------Helpers---------- */
+  .container {
+    width: 1158px;
+    padding: 0 15px;
+  }
+
+  .team .container {
+    width: 1158px;
+    padding: 0 15px;
+  }
+  /* ---------------------------------------- */
+  /* ----------Header---------- */
+
+  .header-nav {
+    gap: 76px;
+  }
+
+  .header-address-list {
+    flex-direction: row;
+    gap: 40px;
+  }
+
+  .menu-open-btn {
+    display: none;
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Hero---------- */
+  .hero {
+    padding: 188px 0;
+    background-image:
+      linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+      url("../images/hero-bg-desk.jpg");
+  }
+
+  @media screen and (-webkit-min-device-pixel-ratio: 2),
+    (min-resolution: 192dpi),
+    (min-resolution: 2dppx) {
+    .hero-container {
+      background-image:
+        linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+        url("../images/hero-bg-desk-2x.jpg");
+    }
+  }
+
+  .hero-title {
+    max-width: 496px;
+    margin-bottom: 48px;
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Advantages---------- */
+
+  .advantages {
+    padding: 120px 0;
+  }
+
+  .advantages-list {
+    flex-direction: row;
+    flex-wrap: nowrap;
+
+    gap: 24px;
+  }
+
+  .advantages-item {
+    flex-basis: calc((100% - 72px) / 4);
+  }
+
+  .advantages-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 112px;
+    background: #f4f4fd;
+    border-radius: 4px;
+    border: 1px solid #8e8f99;
+    margin-bottom: 8px;
+  }
+
+  .advantages-subtitle {
+    font-weight: 500;
+    font-size: 20px;
+  }
+
+  .advantages-text {
+    font-weight: 400;
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Team---------- */
+
+  .team {
+    padding: 120px 0;
+  }
+
+  .team-list {
+    flex-wrap: unset;
+
+    gap: 24px;
+  }
+
+  .team-item {
+    flex-basis: calc((100% - 72px) / 4);
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Portfolio---------- */
+
+  .portfolio {
+    padding: 120px 0;
+  }
+
+  .portfolio-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px 24px;
+  }
+
+  .portfolio-item {
+    flex-basis: calc((100% - 48px) / 3);
+  }
+
+  /* ---------------------------------------- */
+
+  /* ----------Footer---------- */
+
+  .footer {
+    padding: 100px 0;
+  }
+
+  .footer .container {
+    width: 1158px;
+  }
+
+  .footer-container {
+    flex-wrap: nowrap;
+  }
+
+  .footer-info {
+    text-align: unset;
+    margin-right: auto;
+    margin-bottom: 0;
+  }
+
+  .footer-social {
+    text-align: unset;
+    margin-right: 80px;
+  }
+
+  .footer-form {
+    gap: 24px;
+  }
+
+  .footer-text {
+    max-width: 264px;
+  }
+  /* ---------------------------------------- */
+
+  /* ----------Modal---------- */
+
+  /* ---------------------------------------- */
+}
